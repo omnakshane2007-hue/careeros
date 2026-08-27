@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "software_developer",
+    "career_name": "Software Developer",
+    "description": "Design, build, and maintain software applications across web, mobile, and enterprise platforms. Work in agile teams to deliver user-facing features and backend services.",
+    "required_skills": ["Programming", "Problem Solving", "Data Structures", "Algorithms", "Version Control (Git)", "Debugging"],
+    "optional_skills": ["Cloud Services", "DevOps", "System Design", "Testing"],
+    "interests": ["technology", "programming", "problem-solving", "building products", "software"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior Software Developer", "Software Engineering Intern", "Associate Engineer", "Junior Full Stack Developer"],
+    "courses": [
+      {
+        "name": "The Odin Project",
+        "provider": "The Odin Project",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.theodinproject.com",
+        "relevance": "Full-stack web development curriculum from scratch"
+      },
+      {
+        "name": "CS50's Introduction to Computer Science",
+        "provider": "Harvard / edX",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit) / $199 (certificate)",
+        "url": "https://cs50.harvard.edu/x",
+        "relevance": "Foundational CS course used worldwide by beginners and professionals"
+      },
+      {
+        "name": "Meta Back-End Developer Professional Certificate",
+        "provider": "Coursera / Meta",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/professional-certificates/meta-back-end-developer",
+        "relevance": "Industry-recognized backend certification from Meta"
+      }
+    ]
+  },
+  {
+    "id": "ai_ml_engineer",
+    "career_name": "AI / Machine Learning Engineer",
+    "description": "Build and deploy machine learning models and AI systems at scale. Work on data pipelines, model training, evaluation, and production deployment.",
+    "required_skills": ["Python", "Mathematics", "Statistics", "Machine Learning", "Data Analysis"],
+    "optional_skills": ["Deep Learning", "TensorFlow", "PyTorch", "Cloud ML", "MLOps", "NLP"],
+    "interests": ["artificial intelligence", "machine learning", "data", "research", "mathematics", "technology"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior ML Engineer", "AI Research Intern", "Data Analyst", "ML Ops Analyst"],
+    "courses": [
+      {
+        "name": "Machine Learning Specialization",
+        "provider": "Coursera / DeepLearning.AI",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+        "relevance": "Andrew Ng's flagship ML course, industry gold standard"
+      },
+      {
+        "name": "Google Machine Learning Crash Course",
+        "provider": "Google",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://developers.google.com/machine-learning/crash-course",
+        "relevance": "Free, practical ML intro from Google engineers"
+      },
+      {
+        "name": "TensorFlow Developer Certificate",
+        "provider": "Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$100",
+        "url": "https://www.tensorflow.org/certificate",
+        "relevance": "Industry-recognized ML engineering certification"
+      }
+    ]
+  },
+  {
+    "id": "data_analyst",
+    "career_name": "Data Analyst",
+    "description": "Collect, clean, and analyze datasets to extract actionable business insights. Create dashboards, reports, and visualizations for decision-makers.",
+    "required_skills": ["SQL", "Excel", "Data Visualization", "Statistical Analysis", "Critical Thinking"],
+    "optional_skills": ["Python", "Power BI", "Tableau", "R", "Business Intelligence"],
+    "interests": ["data", "analytics", "business", "problem-solving", "numbers", "reporting"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["Junior Data Analyst", "Business Intelligence Intern", "Operations Analyst", "Reporting Analyst"],
+    "courses": [
+      {
+        "name": "Google Data Analytics Professional Certificate",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month (~6 months)",
+        "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
+        "relevance": "Comprehensive analyst certification recognized by 150+ employers"
+      },
+      {
+        "name": "SQL for Data Science",
+        "provider": "Coursera / UC Davis",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/sql-for-data-science",
+        "relevance": "Core SQL skills for data analysis"
+      },
+      {
+        "name": "Kaggle Learn — Data Analysis",
+        "provider": "Kaggle",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.kaggle.com/learn",
+        "relevance": "Hands-on data skills with real datasets"
+      }
+    ]
+  },
+  {
+    "id": "data_scientist",
+    "career_name": "Data Scientist",
+    "description": "Apply statistical modeling, machine learning, and domain expertise to solve complex business problems. Bridge the gap between raw data and strategic decisions.",
+    "required_skills": ["Python", "R", "Statistics", "Machine Learning", "Data Wrangling", "Communication"],
+    "optional_skills": ["Deep Learning", "A/B Testing", "Experimental Design", "NLP", "Big Data"],
+    "interests": ["research", "data", "artificial intelligence", "mathematics", "problem-solving", "science"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior Data Scientist", "Data Analyst", "ML Research Intern", "Quantitative Analyst"],
+    "courses": [
+      {
+        "name": "IBM Data Science Professional Certificate",
+        "provider": "Coursera / IBM",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/professional-certificates/ibm-data-science",
+        "relevance": "End-to-end data science program from IBM"
+      },
+      {
+        "name": "Statistics with Python Specialization",
+        "provider": "Coursera / University of Michigan",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/statistics-with-python",
+        "relevance": "Statistical foundation essential for data science"
+      },
+      {
+        "name": "Fast.ai Practical Deep Learning",
+        "provider": "fast.ai",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://course.fast.ai",
+        "relevance": "Practical deep learning used by researchers worldwide"
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity_analyst",
+    "career_name": "Cybersecurity Analyst",
+    "description": "Protect organizations from digital threats by monitoring networks, analyzing vulnerabilities, and responding to security incidents. A high-growth field with strong job security.",
+    "required_skills": ["Networking", "Linux", "Security Fundamentals", "Analytical Thinking", "Problem Solving"],
+    "optional_skills": ["Ethical Hacking", "SIEM Tools", "Python", "Cloud Security", "Incident Response"],
+    "interests": ["security", "technology", "privacy", "problem-solving", "networks", "hacking"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["SOC Analyst", "Junior Security Analyst", "IT Security Intern", "Penetration Testing Trainee"],
+    "courses": [
+      {
+        "name": "Google Cybersecurity Professional Certificate",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month (~6 months)",
+        "url": "https://www.coursera.org/professional-certificates/google-cybersecurity",
+        "relevance": "Entry-level cybersecurity cert recognized by Google and partners"
+      },
+      {
+        "name": "CompTIA Security+",
+        "provider": "CompTIA",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$392 (exam)",
+        "url": "https://www.comptia.org/certifications/security",
+        "relevance": "Most recognized entry-level cybersecurity certification globally"
+      },
+      {
+        "name": "TryHackMe — SOC Level 1",
+        "provider": "TryHackMe",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$14/month",
+        "url": "https://tryhackme.com/path/outline/soclevel1",
+        "relevance": "Hands-on cybersecurity practice environment"
+      }
+    ]
+  },
+  {
+    "id": "ethical_hacker",
+    "career_name": "Ethical Hacker / Penetration Tester",
+    "description": "Legally assess and exploit system vulnerabilities to help organizations protect against cyber threats. Perform authorized security audits, penetration tests, and vulnerability assessments.",
+    "required_skills": ["Linux", "Networking", "Security Fundamentals", "Python", "Vulnerability Assessment"],
+    "optional_skills": ["Penetration Testing", "Bash Scripting", "Web Security (OWASP)", "Metasploit", "Burp Suite", "Wireshark"],
+    "interests": ["cybersecurity", "ethical hacking", "security", "hacking", "technology", "problem-solving", "networks"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["Junior Penetration Tester", "Cybersecurity Analyst", "Vulnerability Assessment Analyst", "Security Intern"],
+    "courses": [
+      {
+        "name": "TryHackMe — Complete Beginner & Pre-Security",
+        "provider": "TryHackMe",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (Free tier available)",
+        "url": "https://tryhackme.com",
+        "relevance": "Interactive hands-on cyber labs covering Linux, networking, and web security"
+      },
+      {
+        "name": "Certified Ethical Hacker (CEH) / eJPT",
+        "provider": "INE Security / EC-Council",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$249 (eJPT) / $1,199 (CEH)",
+        "url": "https://security.ine.com/certifications/ejpt-certification",
+        "relevance": "Practical, hands-on penetration testing certification for beginners"
+      },
+      {
+        "name": "PortSwigger Web Security Academy",
+        "provider": "PortSwigger",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://portswigger.net/web-security",
+        "relevance": "Free, world-class web application security labs by creators of Burp Suite"
+      }
+    ]
+  },
+  {
+    "id": "cloud_engineer",
+    "career_name": "Cloud Engineer",
+    "description": "Design, deploy, and manage scalable cloud infrastructure on platforms like AWS, Azure, and GCP. Ensure reliability, security, and cost optimization of cloud systems.",
+    "required_skills": ["Cloud Platforms", "Networking", "Linux", "Scripting", "Infrastructure"],
+    "optional_skills": ["Kubernetes", "Terraform", "Docker", "CI/CD", "Cost Optimization"],
+    "interests": ["technology", "infrastructure", "cloud", "automation", "systems"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["Junior Cloud Engineer", "Cloud Operations Analyst", "DevOps Intern", "Systems Administrator"],
+    "courses": [
+      {
+        "name": "AWS Cloud Practitioner Essentials",
+        "provider": "AWS Training / Coursera",
+        "type": "certification",
+        "cost_category": "free",
+        "approximate_cost": "$0 (training) / $100 (exam)",
+        "url": "https://aws.amazon.com/certification/certified-cloud-practitioner",
+        "relevance": "Entry-level AWS certification, essential first step"
+      },
+      {
+        "name": "Google Cloud Associate Cloud Engineer",
+        "provider": "Google Cloud",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$200 (exam)",
+        "url": "https://cloud.google.com/certification/cloud-engineer",
+        "relevance": "Professional Google Cloud infrastructure certification"
+      },
+      {
+        "name": "A Cloud Guru — AWS Solutions Architect",
+        "provider": "A Cloud Guru (Pluralsight)",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$35/month",
+        "url": "https://acloudguru.com",
+        "relevance": "Comprehensive cloud training platform"
+      }
+    ]
+  },
+  {
+    "id": "ux_ui_designer",
+    "career_name": "UX/UI Designer",
+    "description": "Design intuitive and aesthetically pleasing digital experiences. Research user needs, create wireframes, prototypes, and final visual designs for apps and websites.",
+    "required_skills": ["Visual Design", "User Research", "Wireframing", "Prototyping", "Figma", "Empathy"],
+    "optional_skills": ["HTML/CSS", "Motion Design", "Design Systems", "Accessibility", "Usability Testing"],
+    "interests": ["design", "creativity", "user experience", "aesthetics", "art", "psychology", "technology"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Junior UX Designer", "UI Designer Intern", "Product Designer", "Visual Designer"],
+    "courses": [
+      {
+        "name": "Google UX Design Professional Certificate",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month (~7 months)",
+        "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+        "relevance": "Most comprehensive and recognized UX design certification"
+      },
+      {
+        "name": "Figma for Beginners",
+        "provider": "Figma / YouTube",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.figma.com/resources/learn-design",
+        "relevance": "Master the industry-standard design tool"
+      },
+      {
+        "name": "Interaction Design Foundation — UX Design",
+        "provider": "Interaction Design Foundation",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$16/month",
+        "url": "https://www.interaction-design.org",
+        "relevance": "Deep UX theory and practice with expert instructors"
+      }
+    ]
+  },
+  {
+    "id": "devops_engineer",
+    "career_name": "DevOps Engineer",
+    "description": "Bridge development and operations through automation, CI/CD pipelines, containerization, and infrastructure as code. Enable faster, more reliable software delivery.",
+    "required_skills": ["Linux", "Scripting (Bash/Python)", "Docker", "CI/CD", "Version Control"],
+    "optional_skills": ["Kubernetes", "Terraform", "Ansible", "Cloud Platforms", "Monitoring"],
+    "interests": ["automation", "infrastructure", "technology", "efficiency", "systems", "programming"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior DevOps Engineer", "Site Reliability Engineer Intern", "Platform Engineer", "Build Engineer"],
+    "courses": [
+      {
+        "name": "Docker and Kubernetes: The Complete Guide",
+        "provider": "Udemy",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$15–$20 (sale price)",
+        "url": "https://www.udemy.com/course/docker-and-kubernetes-the-complete-guide",
+        "relevance": "Most practical containerization and orchestration course"
+      },
+      {
+        "name": "HashiCorp Terraform Associate",
+        "provider": "HashiCorp",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$70.50 (exam)",
+        "url": "https://www.hashicorp.com/certification/terraform-associate",
+        "relevance": "Infrastructure as Code certification from HashiCorp"
+      },
+      {
+        "name": "GitHub Actions Documentation",
+        "provider": "GitHub",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://docs.github.com/en/actions",
+        "relevance": "Free CI/CD automation with GitHub Actions"
+      }
+    ]
+  },
+  {
+    "id": "business_analyst",
+    "career_name": "Business Analyst",
+    "description": "Act as the bridge between business stakeholders and technology teams. Gather requirements, model processes, and ensure solutions meet business objectives.",
+    "required_skills": ["Communication", "Requirements Gathering", "Process Mapping", "SQL", "Excel", "Critical Thinking"],
+    "optional_skills": ["JIRA", "Agile/Scrum", "Power BI", "Stakeholder Management", "Project Management"],
+    "interests": ["business", "problem-solving", "communication", "technology", "process improvement", "strategy"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Junior Business Analyst", "Business Systems Analyst", "Associate Analyst", "Project Coordinator"],
+    "courses": [
+      {
+        "name": "Business Analysis Fundamentals",
+        "provider": "IIBA / Udemy",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$20",
+        "url": "https://www.udemy.com/course/business-analysis-ba",
+        "relevance": "IIBA-aligned foundational business analysis curriculum"
+      },
+      {
+        "name": "CBAP Certification Prep",
+        "provider": "IIBA",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$325 (exam)",
+        "url": "https://www.iiba.org/certification",
+        "relevance": "Premier global business analysis certification"
+      },
+      {
+        "name": "Google Project Management Certificate",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/professional-certificates/google-project-management",
+        "relevance": "Covers project and business management essentials"
+      }
+    ]
+  },
+  {
+    "id": "digital_marketing_specialist",
+    "career_name": "Digital Marketing Specialist",
+    "description": "Plan and execute online marketing campaigns across SEO, paid ads, social media, email, and content marketing. Analyze performance metrics and optimize campaigns.",
+    "required_skills": ["Marketing Fundamentals", "Social Media", "Analytics", "Copywriting", "Communication"],
+    "optional_skills": ["SEO", "Google Ads", "Email Marketing", "Content Strategy", "CRM Tools"],
+    "interests": ["marketing", "creativity", "social media", "communication", "business", "writing"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Marketing Coordinator", "Social Media Manager", "SEO Analyst", "Digital Marketing Intern"],
+    "courses": [
+      {
+        "name": "Google Digital Marketing & E-commerce Certificate",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce",
+        "relevance": "Comprehensive digital marketing certification from Google"
+      },
+      {
+        "name": "HubSpot Content Marketing Certification",
+        "provider": "HubSpot Academy",
+        "type": "certification",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://academy.hubspot.com/courses/content-marketing",
+        "relevance": "Industry-recognized free content marketing certification"
+      },
+      {
+        "name": "Google Analytics Certification",
+        "provider": "Google Skillshop",
+        "type": "certification",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://skillshop.google.com",
+        "relevance": "Essential free analytics certification for all marketers"
+      }
+    ]
+  },
+  {
+    "id": "product_manager",
+    "career_name": "Product Manager",
+    "description": "Own the vision, strategy, and roadmap of a product. Work cross-functionally with engineering, design, and business teams to deliver user value and business outcomes.",
+    "required_skills": ["Strategic Thinking", "Communication", "User Research", "Data Analysis", "Leadership", "Prioritization"],
+    "optional_skills": ["SQL", "A/B Testing", "Agile", "Market Research", "OKRs", "Roadmapping"],
+    "interests": ["strategy", "leadership", "technology", "business", "problem-solving", "user experience", "entrepreneurship"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Associate Product Manager", "Product Analyst", "Product Intern", "Program Manager"],
+    "courses": [
+      {
+        "name": "Product Management Fundamentals",
+        "provider": "Coursera / Duke University",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/product-management",
+        "relevance": "Structured PM foundations from Duke faculty"
+      },
+      {
+        "name": "Reforge Product Management Program",
+        "provider": "Reforge",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$1,995/year",
+        "url": "https://www.reforge.com",
+        "relevance": "Senior PM upskilling — best advanced PM program available"
+      },
+      {
+        "name": "Y Combinator Startup School",
+        "provider": "Y Combinator",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.startupschool.org",
+        "relevance": "Free product thinking and entrepreneurial mindset training"
+      }
+    ]
+  },
+  {
+    "id": "financial_analyst",
+    "career_name": "Financial Analyst",
+    "description": "Evaluate financial data, build models, and provide investment and business insights. Work in banking, consulting, corporate finance, or fintech.",
+    "required_skills": ["Financial Modeling", "Excel", "Accounting Fundamentals", "Statistics", "Communication"],
+    "optional_skills": ["Python", "SQL", "Valuation", "Bloomberg Terminal", "Financial Reporting"],
+    "interests": ["finance", "economics", "numbers", "business", "investing", "markets", "analysis"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Financial Analyst", "Investment Banking Analyst", "Junior Accountant", "Finance Intern"],
+    "courses": [
+      {
+        "name": "Financial Modeling & Valuation Analyst (FMVA)",
+        "provider": "CFI (Corporate Finance Institute)",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$497/year",
+        "url": "https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program",
+        "relevance": "Premier financial modeling certification"
+      },
+      {
+        "name": "Introduction to Finance",
+        "provider": "Coursera / University of Michigan",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/finance-accounting",
+        "relevance": "Solid finance fundamentals from Michigan Ross"
+      },
+      {
+        "name": "Khan Academy — Finance",
+        "provider": "Khan Academy",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.khanacademy.org/economics-finance-domain",
+        "relevance": "Free finance fundamentals with excellent explanations"
+      }
+    ]
+  },
+  {
+    "id": "graphic_designer",
+    "career_name": "Graphic Designer",
+    "description": "Create visual content for brands, campaigns, and digital products. Work with logos, typography, layout, illustration, and brand identity systems.",
+    "required_skills": ["Visual Design", "Adobe Creative Suite", "Typography", "Color Theory", "Creativity"],
+    "optional_skills": ["Motion Graphics", "Branding", "Illustration", "Figma", "Print Design"],
+    "interests": ["art", "design", "creativity", "visual communication", "branding", "aesthetics"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Junior Graphic Designer", "Visual Designer", "Design Intern", "Creative Coordinator"],
+    "courses": [
+      {
+        "name": "Graphic Design Specialization",
+        "provider": "Coursera / California Institute of the Arts",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/graphic-design",
+        "relevance": "Theory and practice from CalArts — one of the best design schools"
+      },
+      {
+        "name": "Adobe Certified Professional",
+        "provider": "Adobe",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$180 (exam)",
+        "url": "https://www.adobe.com/products/certify.html",
+        "relevance": "Industry-standard Adobe tool certification"
+      },
+      {
+        "name": "Canva Design School",
+        "provider": "Canva",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.canva.com/learn/design",
+        "relevance": "Free visual design fundamentals and practice"
+      }
+    ]
+  },
+  {
+    "id": "ux_researcher",
+    "career_name": "UX Researcher",
+    "description": "Conduct qualitative and quantitative research to understand user behaviors, needs, and motivations. Translate insights into product decisions and design improvements.",
+    "required_skills": ["User Research Methods", "Interviewing", "Survey Design", "Data Analysis", "Communication", "Empathy"],
+    "optional_skills": ["Usability Testing", "Affinity Mapping", "Statistics", "Figma", "A/B Testing"],
+    "interests": ["psychology", "human behavior", "design", "research", "user experience", "social science"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Junior UX Researcher", "Research Intern", "User Insights Analyst", "Product Researcher"],
+    "courses": [
+      {
+        "name": "Google UX Design Certificate (Research tracks)",
+        "provider": "Coursera / Google",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/professional-certificates/google-ux-design",
+        "relevance": "Includes dedicated UX research modules"
+      },
+      {
+        "name": "User Research — Methods and Best Practices",
+        "provider": "Interaction Design Foundation",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$16/month",
+        "url": "https://www.interaction-design.org/courses/user-research-methods-and-best-practices",
+        "relevance": "Comprehensive coverage of research methodologies"
+      },
+      {
+        "name": "Nielsen Norman Group UX Research Training",
+        "provider": "Nielsen Norman Group",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$1,749 (course bundle)",
+        "url": "https://www.nngroup.com/training",
+        "relevance": "Gold standard UX research training from industry leaders"
+      }
+    ]
+  },
+  {
+    "id": "content_strategist",
+    "career_name": "Content Strategist",
+    "description": "Plan, create, and manage content across channels to achieve brand and business goals. Combine editorial, SEO, and audience strategy with a deep understanding of user intent.",
+    "required_skills": ["Writing", "SEO", "Content Planning", "Communication", "Analytics"],
+    "optional_skills": ["Content Management Systems", "Social Media", "Email Marketing", "Brand Voice", "Video Script Writing"],
+    "interests": ["writing", "creativity", "storytelling", "marketing", "communication", "digital media"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Content Writer", "Junior Content Strategist", "SEO Writer", "Editorial Coordinator"],
+    "courses": [
+      {
+        "name": "Content Strategy for Professionals",
+        "provider": "Coursera / Northwestern University",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/content-strategy",
+        "relevance": "Academic-quality content strategy from Northwestern"
+      },
+      {
+        "name": "HubSpot Content Marketing Certification",
+        "provider": "HubSpot Academy",
+        "type": "certification",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://academy.hubspot.com",
+        "relevance": "Free, recognized content marketing certification"
+      },
+      {
+        "name": "SEO Fundamentals by Google",
+        "provider": "Google Skillshop",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://skillshop.google.com",
+        "relevance": "Free SEO training from Google"
+      }
+    ]
+  },
+  {
+    "id": "medical_doctor",
+    "career_name": "Medical Doctor / Physician",
+    "description": "Diagnose, treat, and prevent illnesses and injuries to promote patient health. Requires clinical education (e.g. MBBS/MD, residency, licensing) with strong foundational biology, chemistry, and clinical skills.",
+    "required_skills": ["Biology", "Chemistry", "Clinical Aptitude", "Empathy & Communication", "Critical Thinking", "Patient Care"],
+    "optional_skills": ["Medical Research", "Pharmacology", "Anatomy", "Healthcare Ethics", "Diagnostics"],
+    "interests": ["medicine", "healthcare", "biology", "science", "helping people", "patient care", "doctor"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Pre-Med Student", "Medical Intern", "Resident Physician", "Clinical Research Coordinator"],
+    "courses": [
+      {
+        "name": "Khan Academy MCAT & Pre-Med Preparation",
+        "provider": "Khan Academy / AAMC",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.khanacademy.org/test-prep/mcat",
+        "relevance": "Complete foundational biology, biochemistry, and organic chemistry prep for medical school"
+      },
+      {
+        "name": "Anatomy: Human Neuroanatomy Specialization",
+        "provider": "Coursera / University of Michigan",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (Free audit)",
+        "url": "https://www.coursera.org/learn/human-anatomy",
+        "relevance": "Foundational medical anatomy taught by university medical faculty"
+      },
+      {
+        "name": "Stanford Introduction to Clinical Medicine",
+        "provider": "Stanford Online / edX",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit)",
+        "url": "https://online.stanford.edu",
+        "relevance": "Overview of clinical diagnostic reasoning and healthcare ethics"
+      }
+    ]
+  },
+  {
+    "id": "health_informatics_specialist",
+    "career_name": "Health Informatics Specialist",
+    "description": "Apply technology and data management to improve healthcare delivery, patient records, and clinical workflows. Work at the intersection of healthcare and information technology.",
+    "required_skills": ["Healthcare Knowledge", "Database Management", "Data Analysis", "Electronic Health Records", "Communication"],
+    "optional_skills": ["HL7/FHIR", "SQL", "Project Management", "Clinical Workflows", "Python"],
+    "interests": ["healthcare", "technology", "data", "helping people", "science", "systems"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["Health IT Analyst", "Clinical Data Analyst", "EHR Specialist", "Healthcare IT Intern"],
+    "courses": [
+      {
+        "name": "Health Informatics Specialization",
+        "provider": "Coursera / Johns Hopkins",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/health-informatics",
+        "relevance": "Johns Hopkins health informatics curriculum"
+      },
+      {
+        "name": "RHIA Certification Prep",
+        "provider": "AHIMA",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$299 (exam)",
+        "url": "https://www.ahima.org/certification/rhia",
+        "relevance": "Premier health information management certification"
+      },
+      {
+        "name": "Epic EHR Training",
+        "provider": "Epic Systems",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "Varies by employer",
+        "url": "https://www.epic.com/epic/post/training",
+        "relevance": "Dominant EHR system used in 70%+ of US hospitals"
+      }
+    ]
+  },
+  {
+    "id": "biomedical_data_scientist",
+    "career_name": "Biomedical Data Scientist",
+    "description": "Apply data science and machine learning to biomedical research, clinical trials, genomics, and drug discovery. Bridge computational and life sciences.",
+    "required_skills": ["Python", "Statistics", "Biology/Life Sciences", "Data Analysis", "Research Skills"],
+    "optional_skills": ["R", "Bioinformatics", "Machine Learning", "Genomics", "Clinical Research"],
+    "interests": ["healthcare", "research", "biology", "data", "science", "medicine", "artificial intelligence"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Bioinformatics Analyst", "Clinical Data Scientist", "Research Assistant", "Computational Biology Intern"],
+    "courses": [
+      {
+        "name": "Bioinformatics Specialization",
+        "provider": "Coursera / UC San Diego",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/bioinformatics",
+        "relevance": "UCSD's computational biology curriculum"
+      },
+      {
+        "name": "Genomic Data Science",
+        "provider": "Coursera / Johns Hopkins",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/genomic-data-science",
+        "relevance": "Johns Hopkins genomics data science program"
+      },
+      {
+        "name": "Introduction to Biology (MIT OpenCourseWare)",
+        "provider": "MIT / edX",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://ocw.mit.edu/courses/biology",
+        "relevance": "Free MIT biology foundations"
+      }
+    ]
+  },
+  {
+    "id": "research_scientist",
+    "career_name": "Research Scientist",
+    "description": "Conduct original research to advance knowledge in a domain. Publish findings, collaborate with academic or industrial research teams, and apply for research grants.",
+    "required_skills": ["Research Methodology", "Scientific Writing", "Data Analysis", "Critical Thinking", "Domain Expertise"],
+    "optional_skills": ["Python", "R", "Statistics", "LaTeX", "Experimental Design"],
+    "interests": ["research", "science", "academia", "writing", "learning", "curiosity", "knowledge"],
+    "coding_intensity": "medium",
+    "typical_entry_level_roles": ["Research Assistant", "Junior Researcher", "Postdoctoral Researcher", "Research Analyst"],
+    "courses": [
+      {
+        "name": "Research Methods",
+        "provider": "Coursera / University of London",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/research-methods",
+        "relevance": "Core research design and methodology"
+      },
+      {
+        "name": "Data Analysis for Research",
+        "provider": "edX / MIT",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit)",
+        "url": "https://www.edx.org/course/data-analysis-for-research",
+        "relevance": "Analytical skills for academic research"
+      },
+      {
+        "name": "Scientific Writing & Publication",
+        "provider": "Coursera / Duke",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/scientific-writing",
+        "relevance": "Essential academic writing skills"
+      }
+    ]
+  },
+  {
+    "id": "instructional_designer",
+    "career_name": "Instructional Designer",
+    "description": "Design and develop learning experiences, training programs, and educational content. Apply learning science principles to online courses, corporate training, and academic curricula.",
+    "required_skills": ["Curriculum Design", "Writing", "LMS Platforms", "Visual Design", "Communication"],
+    "optional_skills": ["eLearning Tools (Articulate/Adobe)", "Video Production", "Graphic Design", "Data Analytics", "Assessment Design"],
+    "interests": ["education", "teaching", "creativity", "design", "helping people", "writing", "learning"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["Instructional Design Intern", "eLearning Developer", "Training Coordinator", "Content Developer"],
+    "courses": [
+      {
+        "name": "Instructional Design MasterClass",
+        "provider": "Udemy",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$20",
+        "url": "https://www.udemy.com/course/instructional-design-masterclass",
+        "relevance": "Comprehensive ID process from needs analysis to evaluation"
+      },
+      {
+        "name": "Articulate 360 Training",
+        "provider": "Articulate",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://community.articulate.com/training",
+        "relevance": "Learn the leading eLearning authoring tool"
+      },
+      {
+        "name": "Association for Talent Development (ATD) Certificate",
+        "provider": "ATD",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$1,295 (members)",
+        "url": "https://www.td.org/certification",
+        "relevance": "Premier L&D professional certification"
+      }
+    ]
+  },
+  {
+    "id": "supply_chain_analyst",
+    "career_name": "Supply Chain & Operations Analyst",
+    "description": "Optimize supply chain operations including procurement, logistics, inventory, and demand planning. Use data to reduce costs and improve operational efficiency.",
+    "required_skills": ["Excel", "Data Analysis", "Logistics Fundamentals", "Problem Solving", "Process Thinking"],
+    "optional_skills": ["SQL", "ERP Systems (SAP)", "Supply Chain Management", "Python", "Project Management"],
+    "interests": ["logistics", "operations", "business", "data", "efficiency", "problem-solving", "global trade"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Supply Chain Analyst", "Operations Analyst", "Inventory Analyst", "Procurement Intern"],
+    "courses": [
+      {
+        "name": "Supply Chain Management Specialization",
+        "provider": "Coursera / Rutgers",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/supply-chain-management",
+        "relevance": "Comprehensive supply chain management curriculum"
+      },
+      {
+        "name": "APICS CSCP Certification",
+        "provider": "APICS",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$995 (member price)",
+        "url": "https://www.ascm.org/credentials/cscp",
+        "relevance": "Global supply chain management certification"
+      },
+      {
+        "name": "Introduction to Operations Management",
+        "provider": "Coursera / Wharton",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/wharton-operations",
+        "relevance": "Wharton's operations management foundations"
+      }
+    ]
+  },
+  {
+    "id": "sustainability_analyst",
+    "career_name": "Sustainability & ESG Analyst",
+    "description": "Evaluate and improve environmental, social, and governance (ESG) performance of organizations. Develop sustainability strategies, reporting, and carbon reduction programs.",
+    "required_skills": ["Environmental Knowledge", "Data Analysis", "Report Writing", "Stakeholder Communication", "Research"],
+    "optional_skills": ["GRI Standards", "Carbon Accounting", "LCA Analysis", "Policy Knowledge", "Excel"],
+    "interests": ["sustainability", "environment", "climate", "business", "policy", "social impact", "research"],
+    "coding_intensity": "none",
+    "typical_entry_level_roles": ["ESG Analyst", "Sustainability Coordinator", "Corporate Social Responsibility Analyst", "Environmental Consultant"],
+    "courses": [
+      {
+        "name": "Sustainability and Development",
+        "provider": "Coursera / University of Michigan",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/sustainability",
+        "relevance": "Comprehensive sustainability foundations"
+      },
+      {
+        "name": "GRI Sustainability Reporting",
+        "provider": "GRI Academy",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$500–$1,500",
+        "url": "https://www.globalreporting.org/capacity-building",
+        "relevance": "Industry-standard ESG reporting certification"
+      },
+      {
+        "name": "Climate Change and Health",
+        "provider": "Coursera / Yale",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit)",
+        "url": "https://www.coursera.org/learn/climate-change-and-health",
+        "relevance": "Free Yale course on environmental impact"
+      }
+    ]
+  },
+  {
+    "id": "entrepreneur_startup_founder",
+    "career_name": "Startup Founder / Entrepreneur",
+    "description": "Build and scale a company from idea to product-market fit. Combine vision, execution, fundraising, team building, and customer development.",
+    "required_skills": ["Leadership", "Problem Solving", "Communication", "Business Model Thinking", "Resilience", "Networking"],
+    "optional_skills": ["Sales", "Product Development", "Marketing", "Financial Planning", "Fundraising", "Technical Skills"],
+    "interests": ["entrepreneurship", "business", "innovation", "technology", "leadership", "creativity", "social impact"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Startup Founder", "Co-Founder", "Growth Hacker", "Entrepreneur-in-Residence"],
+    "courses": [
+      {
+        "name": "Y Combinator Startup School",
+        "provider": "Y Combinator",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://www.startupschool.org",
+        "relevance": "Free startup education from the world's top accelerator"
+      },
+      {
+        "name": "Entrepreneurship Specialization",
+        "provider": "Coursera / Wharton",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/wharton-entrepreneurship",
+        "relevance": "Wharton's complete entrepreneurship curriculum"
+      },
+      {
+        "name": "How to Start a Startup",
+        "provider": "Stanford / YouTube",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://startupclass.samaltman.com",
+        "relevance": "Free Stanford/YC startup course taught by top founders"
+      }
+    ]
+  },
+  {
+    "id": "mobile_app_developer",
+    "career_name": "Mobile App Developer",
+    "description": "Build native and cross-platform mobile applications for iOS and Android. Work on user-facing features, performance optimization, and App Store deployment.",
+    "required_skills": ["Programming", "Mobile Development", "UI Development", "Version Control", "Problem Solving"],
+    "optional_skills": ["Swift", "Kotlin", "React Native", "Flutter", "API Integration", "App Store Optimization"],
+    "interests": ["technology", "programming", "mobile", "apps", "user experience", "products"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior Mobile Developer", "iOS/Android Intern", "React Native Developer", "Mobile Engineer"],
+    "courses": [
+      {
+        "name": "iOS App Development with Swift",
+        "provider": "Coursera / University of Toronto",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/app-development",
+        "relevance": "Comprehensive iOS development curriculum"
+      },
+      {
+        "name": "Flutter & Dart — The Complete Guide",
+        "provider": "Udemy / Maximilian Schwarzmüller",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$15–$20 (sale)",
+        "url": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps",
+        "relevance": "Best cross-platform mobile development course"
+      },
+      {
+        "name": "Android Developer Training",
+        "provider": "Google / Android Developers",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://developer.android.com/courses",
+        "relevance": "Free official Android development training from Google"
+      }
+    ]
+  },
+  {
+    "id": "nlp_engineer",
+    "career_name": "NLP / Conversational AI Engineer",
+    "description": "Build systems that understand and generate human language — chatbots, voice assistants, sentiment analysis, text classification, and large language model applications.",
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "Linguistics Basics", "Text Processing"],
+    "optional_skills": ["Transformers/BERT/GPT", "spaCy", "NLTK", "LLM APIs", "RAG", "Vector Databases"],
+    "interests": ["language", "artificial intelligence", "machine learning", "linguistics", "technology", "research"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["NLP Engineer", "Conversational AI Developer", "Applied ML Engineer", "AI Research Intern"],
+    "courses": [
+      {
+        "name": "Natural Language Processing Specialization",
+        "provider": "Coursera / DeepLearning.AI",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/specializations/natural-language-processing",
+        "relevance": "DeepLearning.AI's complete NLP curriculum"
+      },
+      {
+        "name": "HuggingFace NLP Course",
+        "provider": "Hugging Face",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://huggingface.co/learn/nlp-course",
+        "relevance": "Free NLP course using transformers — industry standard tools"
+      },
+      {
+        "name": "LLM Bootcamp",
+        "provider": "Full Stack Deep Learning",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp",
+        "relevance": "Practical LLM application development"
+      }
+    ]
+  },
+  {
+    "id": "social_impact_technologist",
+    "career_name": "Social Impact Technologist",
+    "description": "Apply technology and data to solve social problems in areas like education, public health, poverty, and civic engagement. Work at NGOs, governments, or social enterprises.",
+    "required_skills": ["Communication", "Project Management", "Data Analysis", "Community Engagement", "Problem Solving"],
+    "optional_skills": ["Programming", "Data Visualization", "Advocacy", "Grant Writing", "Research"],
+    "interests": ["social impact", "helping people", "technology", "education", "public health", "community", "sustainability"],
+    "coding_intensity": "low",
+    "typical_entry_level_roles": ["Program Analyst", "Technology for Development Associate", "Digital Inclusion Specialist", "Civic Tech Fellow"],
+    "courses": [
+      {
+        "name": "Social Entrepreneurship",
+        "provider": "Coursera / Copenhagen Business School",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit)",
+        "url": "https://www.coursera.org/learn/social-entrepreneurship",
+        "relevance": "Free social enterprise design and launch course"
+      },
+      {
+        "name": "Data-Driven Decision Making for Social Impact",
+        "provider": "edX / MIT",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0 (audit)",
+        "url": "https://www.edx.org",
+        "relevance": "Data for social good fundamentals"
+      },
+      {
+        "name": "Nonprofit Leadership",
+        "provider": "Coursera / Duke",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$49/month",
+        "url": "https://www.coursera.org/learn/nonprofit",
+        "relevance": "Leadership in mission-driven organizations"
+      }
+    ]
+  },
+  {
+    "id": "game_developer",
+    "career_name": "Game Developer",
+    "description": "Design, build, and ship interactive game experiences for PC, console, and mobile platforms. Work on gameplay systems, graphics, AI, and player experience.",
+    "required_skills": ["Programming", "Game Engines (Unity/Unreal)", "Mathematics", "Problem Solving", "3D/2D Math"],
+    "optional_skills": ["C#", "C++", "Game Design", "3D Modeling", "Shader Programming", "Multiplayer Networking"],
+    "interests": ["games", "creativity", "technology", "programming", "interactive media", "storytelling", "art"],
+    "coding_intensity": "high",
+    "typical_entry_level_roles": ["Junior Game Developer", "Game Engineer Intern", "QA Tester", "Level Designer"],
+    "courses": [
+      {
+        "name": "Unity Certified Associate: Game Developer",
+        "provider": "Unity Technologies",
+        "type": "certification",
+        "cost_category": "paid",
+        "approximate_cost": "$150 (exam)",
+        "url": "https://unity.com/products/unity-certifications",
+        "relevance": "Official Unity certification for game developers"
+      },
+      {
+        "name": "Complete C# Unity Game Developer 2D",
+        "provider": "Udemy / GameDev.tv",
+        "type": "course",
+        "cost_category": "paid",
+        "approximate_cost": "$15–$20 (sale)",
+        "url": "https://www.udemy.com/course/unitycourse",
+        "relevance": "Best-selling Unity beginner course with 800K+ students"
+      },
+      {
+        "name": "Unreal Online Learning",
+        "provider": "Epic Games",
+        "type": "course",
+        "cost_category": "free",
+        "approximate_cost": "$0",
+        "url": "https://dev.epicgames.com/community/learning",
+        "relevance": "Free Unreal Engine learning platform from Epic Games"
+      }
+    ]
+  }
+]
